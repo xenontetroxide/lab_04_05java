@@ -1,0 +1,1 @@
+java.exe -classpath "../../" my.labs.AppRun

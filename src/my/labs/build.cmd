@@ -1,0 +1,1 @@
+javac.exe -cp ".\my\labs" *.java
